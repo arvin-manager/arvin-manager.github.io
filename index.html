@@ -357,6 +357,11 @@
       h1 { font-size: 34px; }
       .cta-section { margin: 0 16px 64px; border-radius: 16px; }
     }
+  .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(210px, 260px); align-items: center; gap: clamp(32px, 6vw, 80px); max-width: 1080px; text-align: left; }
+  .hero-sub { margin: 0 0 36px; }
+  .hero-actions { justify-content: flex-start; }
+  .hero-preview { display: block; width: 100%; height: auto; max-width: 260px; justify-self: center; border-radius: 20px; box-shadow: 0 20px 55px rgba(30, 69, 130, 0.16); }
+  @media (max-width: 700px) { .hero { grid-template-columns: 1fr; text-align: center; gap: 40px; } .hero-sub { margin: 0 auto 36px; } .hero-actions { justify-content: center; } .hero-preview { max-width: 250px; } }
   </style>
 </head>
 <body>
@@ -380,7 +385,8 @@
 <main>
 <!-- Hero -->
 <div class="hero">
-
+<div class="hero-copy">
+  
   <h1>工時記錄、打卡<br/>與薪資試算</h1>
   <p class="hero-sub">工時記錄大師 HourLedger，為時薪打工、兼職與輪班工作整理每天的上下班、休息和加班紀錄，發薪時有明細可核對。</p>
   <div class="hero-actions">
@@ -390,6 +396,7 @@
     </a>
     <a class="btn-secondary" href="/work-hours-calculator/">免費試算工時與時薪</a>
   </div>
+</div><img class="hero-preview" src="/hourledger-preview.webp" alt="工時記錄大師的工時記錄與補記畫面">
 </div>
 
 <!-- Features -->
