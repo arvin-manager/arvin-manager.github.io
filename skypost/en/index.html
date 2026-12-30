@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>Privacy Policy · Sky Post</title>
+<meta name="description" content="Sky Post is developed by Feifan An. Battles work offline. Connecting as a guest or signing in with Apple enables online recruitment and progress sync outside battles. Local-only versions have no cloud service. Rewarded ads are currently off. The video sections below describe what happens if they become available.">
+<meta name="theme-color" content="#10294a">
+<link rel="canonical" href="https://arvin-manager.github.io/skypost/en/">
+<link rel="alternate" hreflang="zh-Hans" href="https://arvin-manager.github.io/skypost/">
+<link rel="alternate" hreflang="zh-Hant" href="https://arvin-manager.github.io/skypost/zh-Hant/">
+<link rel="alternate" hreflang="en" href="https://arvin-manager.github.io/skypost/en/">
+<link rel="alternate" hreflang="ja" href="https://arvin-manager.github.io/skypost/ja/">
+<link rel="alternate" hreflang="ko" href="https://arvin-manager.github.io/skypost/ko/">
+<link rel="alternate" hreflang="x-default" href="https://arvin-manager.github.io/skypost/en/">
+<link rel="icon" type="image/png" href="../art/icon.png">
+<link rel="stylesheet" href="../post.css">
+<link rel="stylesheet" href="../language.css">
+</head><body>
+<header><a class="brand" href="game.html"><img src="../stamp.png" alt="">Sky Post</a><details class="language"><summary aria-label="Language · English">English</summary><div><a href="../index.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/index.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../en/index.html" lang="en" hreflang="en" aria-current="page">English</a><a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/index.html" lang="ko" hreflang="ko">한국어</a></div></details>
+<nav><a href="game.html">Game</a><a href="support.html">Help &amp; Feedback</a><a aria-current="page" href="index.html">Privacy Policy</a></nav></header>
+<main>
+<div class="heading"><div><h1>Privacy Policy</h1><p class="date"><time datetime="2026-12-30">Updated December 30, 2026</time></p></div>
+<img src="../shield.png" alt=""></div>
+<p class="lede">Sky Post is developed by Feifan An. Battles work offline. Connecting as a guest or signing in with Apple enables online recruitment and progress sync outside battles. Local-only versions have no cloud service. Rewarded ads are currently off. The video sections below describe what happens if they become available.</p>
+<section><h2>What stays on your device</h2>
+<p>The game saves stages, wave checkpoints, couriers, teams, gear, resources, reward history and play preferences. It uses the last recovery time to calculate energy. Wave checkpoints, sound and graphics settings stay on this device. You can play without giving your name, phone number or location. The game does not access contacts.</p></section>
+<section><h2>Online accounts and security</h2>
+<p>Firebase Authentication verifies guest and Apple sign-ins and issues an account ID and credentials. Cloudflare Workers verifies credentials, checks progress and settles recruitment. Cloudflare D1 stores an account digest, team, route, energy, equipment, changes to rewards, balances and recruitment records for backup, recovery and duplicate prevention. Sync can run when you return to the lobby or reconnect.</p>
+<p>Apple authenticates you. We do not request your name or email through Sign in with Apple and never receive your Apple password. Apple provides an app-specific identifier and credentials for sign-in, linking and revocation. The iPhone release keeps credentials in Keychain.</p>
+<p>Apple App Attest and Firebase App Check help reject forged requests on iPhone. They use a nonce, app ID, device-generated key ID, attestations and short-lived tokens. The private key stays on your device. If verification fails, protected features are unavailable. Offline battles still work.</p>
+<p>Providers process IP addresses, request times, app version and security results. We use HTTPS and restrict game records by account. We do not sell player data or give ad platforms your credentials, lineup or saves for targeting. Apple, Google and Cloudflare may process information in countries with different privacy laws.</p><p><a href="https://www.apple.com/legal/privacy/">Apple</a> · <a href="https://firebase.google.com/support/privacy">Firebase</a> · <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a></p></section>
+<section><h2>Daily recruitment and optional videos</h2>
+<p>The server tracks daily attempts, draws and guaranteed rewards. Your first draw each day is free. If videos are offered, you may watch one for an extra draw or a revive. Skipping leaves battles, cloud saves and eligible free draws available.</p>
+<p>Selecting a video or opening Settings → Privacy Policy → Ad Privacy prompts Google’s consent tool to check local options. It may save your choice on this device. Use the same menu to review or withdraw it. Some regions have no form. Refusing or withdrawing may affect video availability without changing earlier lawful processing.</p>
+<p>We request non-personalized rewarded ads through Google AdMob. To deliver ads, manage frequency, measure delivery and detect invalid activity, Google may process IP address and approximate region inferred from it, device or app IDs, OS and app versions, impressions, interactions, performance and error data. This depends on device, region and choices.</p>
+<p>A random order token goes to Google. Google returns it with the ad unit, transaction ID, time and reward details. Cloudflare links the order, purpose, time, transaction, settlement and compensation status to your account and, for a revive, the battle ID. These records verify rewards, handle late confirmations and prevent duplicates. Settlement history stays until account deletion.</p>
+<p>For reporting, each local save holds only the most recent video order ID, purpose and time. A new request replaces it. Settings → Help &amp; Feedback → Report Ad lets you clear this local record. This does not cancel open orders or erase server records.</p><p><a href="https://policies.google.com/technologies/partner-sites?hl=en">Google AdMob</a> · <a href="https://policies.google.com/privacy?hl=en">Google</a></p></section>
+<section><h2>Keeping and deleting saves</h2>
+<p>Guests rely on device credentials. Signing out, deleting the app or changing devices can prevent recovery. Link Apple and check your backup first. Signing out ends the session on this device.</p>
+<p>Confirm Delete Account in Settings → Account &amp; Cloud to request deletion of your login, cloud save, assets, recruitment and video orders. Verify the original linked Apple account to revoke authorization. Stay connected and keep the app until deletion finishes. Retry or contact support if interrupted. To block stale credentials, a lock with an account digest and no progress becomes eligible for batch cleanup after two hours, on subsequent deletion requests. Provider disaster recovery copies expire on provider schedules. Settlement and deduplication records remain while the account exists.</p>
+<p>Use Delete App in iOS to remove local app data. Offload App keeps documents and data. Deleting the app leaves the online account intact. Deleting that account can leave independent device saves intact. Device backups may also retain data. Manage those in system settings.</p></section>
+<section><h2>Clipboard and support</h2>
+<p>The app writes to your clipboard only when you choose to copy the email, account ID or feedback template. The template includes game version, stage, screen dimensions and Reduce Flashes setting. Copying sends nothing. Contact opens a mail draft with address and subject. You can paste, edit or discard it. No screenshots, logs or saves are attached automatically.</p>
+<p>Report Ad adds questions to a draft and includes order ID, time and purpose only if you choose. We use your email, message and selected attachments to investigate and reply. We may share ad content, time or transaction details needed for investigation with the ad provider. Mail providers process messages under their own policies.</p>
+<p>We retain support mail only as long as needed for the case and follow-up, then delete or de-identify it unless law requires retention. We do not sell feedback or use it for ads. Email us to stop follow-up, withdraw feedback or request deletion.</p></section>
+<section><h2>This website</h2>
+<p>The game does not open this site on launch. GitHub Pages receives browser requests and may log IP addresses for security. We add no ads, analytics, tracking cookies or online feedback forms. Manage site data in browser settings. We update this page and its date when the policy changes.</p><p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a></p></section>
+<section><h2>Your choices and rights</h2>
+<p>We process account and game data to provide the services you select and security data to prevent cheating, protect accounts and diagnose faults. We seek consent where required. If you are below the local age of consent, review this with a guardian and obtain required permission before going online or sending feedback. A guardian should help minors avoid sending personal details.</p>
+<p>You or your guardian may request access, copies, correction or deletion by email, including if you cannot sign in. Local law may also allow portability, restriction, objection, withdrawal of consent and complaints to a regulator. We verify identity and scope using only necessary details and respond under applicable law. Never send passwords, codes or sign-in tokens. You can reopen this notice in Settings.</p><a class="address" href="mailto:anarvin212@gmail.com?subject=Sky%20Post%20%C2%B7%20Privacy%20request">anarvin212@gmail.com</a></section>
+</main>
+<footer><span>Sky Post · Feifan An</span><a href="game.html">Game</a><a href="support.html">Help &amp; Feedback</a></footer>
+</body></html>

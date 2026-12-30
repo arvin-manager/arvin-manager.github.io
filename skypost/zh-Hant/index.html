@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>隱私權政策 · 天空郵局</title>
+<meta name="description" content="瞭解《天空郵局》如何儲存本機和雲端進度、處理帳號、可選激勵影片與回饋郵件，以及如何刪除資料。">
+<meta name="theme-color" content="#10294a">
+<link rel="canonical" href="https://arvin-manager.github.io/skypost/zh-Hant/">
+<link rel="alternate" hreflang="zh-Hans" href="https://arvin-manager.github.io/skypost/">
+<link rel="alternate" hreflang="zh-Hant" href="https://arvin-manager.github.io/skypost/zh-Hant/">
+<link rel="alternate" hreflang="en" href="https://arvin-manager.github.io/skypost/en/">
+<link rel="alternate" hreflang="ja" href="https://arvin-manager.github.io/skypost/ja/">
+<link rel="alternate" hreflang="ko" href="https://arvin-manager.github.io/skypost/ko/">
+<link rel="alternate" hreflang="x-default" href="https://arvin-manager.github.io/skypost/en/">
+<link rel="icon" type="image/png" href="../art/icon.png">
+<link rel="stylesheet" href="../post.css">
+<link rel="stylesheet" href="../language.css">
+</head><body>
+<header><a class="brand" href="game.html"><img src="../stamp.png" alt="">天空郵局</a><details class="language"><summary aria-label="語言 · 繁體中文">繁體中文</summary><div><a href="../index.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/index.html" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a><a href="../en/index.html" lang="en" hreflang="en">English</a><a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/index.html" lang="ko" hreflang="ko">한국어</a></div></details>
+<nav><a href="game.html">遊戲介紹</a><a href="support.html">幫助與回饋</a><a aria-current="page" href="index.html">隱私權政策</a></nav></header>
+<main>
+<div class="heading"><div><h1>隱私權政策</h1><p class="date"><time datetime="2026-12-30">更新於 2026 年 12 月 30 日</time></p></div>
+<img src="../shield.png" alt=""></div>
+<p class="lede">《天空郵局》由 Feifan An 開發。你可以離線戰鬥。選擇遊客連線或透過 Apple 登入後，遊戲會聯網同步局外進度並提供招募服務。僅有本機存檔的版本不涉及雲端服務。每日招募版支援自選激勵影片，正式廣告在本次更新時暫未開放。下文說明功能開放後會如何處理資料。</p>
+    <section>
+      <h2>遊戲儲存哪些資料</h2>
+      <p>為方便你繼續派送，遊戲在本機儲存關卡進度、波次存檔、郵差與編隊、裝備、資源和領獎記錄。遊戲也會記住聲音、畫面及戰鬥偏好，並根據上次恢復體力的時間計算當前體力。</p>
+      <p>波次斷點和聲音、畫面設定只留在裝置上。遊玩無需提供姓名、電話或位置，遊戲也不會讀取你的通訊錄。</p>
+    </section>
+    <section>
+      <h2>聯網功能如何使用資料</h2>
+      <p>Firebase Authentication 驗證遊客或 Apple 登入身份，提供帳號標識和登入憑證。遊戲使用 Cloudflare Workers 驗證憑證、核對進度並在伺服器結算招募。Cloudflare D1 儲存關聯到帳號的編號摘要、陣容、路線、體力、裝備、獎勵變更、資產與招募記錄，供備份、恢復和防止重複扣發。登入後，遊戲可在返回大廳及網路恢復時自動同步。</p>
+      <p>使用 Apple 登入時，Apple 驗證你的身份。遊戲不主動請求你的姓名或郵箱，也不會獲得你的 Apple 帳號密碼。Apple 提供的應用專屬標識和登入憑證供登入、繫結及撤銷授權使用。正式 iPhone 版將登入憑證儲存在這臺裝置的鑰匙串中。</p>
+      <p>為防止偽造請求，正式 iPhone 版會用 Apple App Attest 和 Firebase App Check 校驗應用與裝置。驗證涉及一次性隨機值、應用標識、裝置生成的金鑰標識、證明和短期令牌。裝置的私鑰留在裝置上。驗證失敗時無法使用需要驗證的聯網功能，仍可離線戰鬥。</p>
+      <p>提供聯網功能時，服務商會處理網路地址、請求時間、應用版本相關資訊及安全驗證結果。我們透過 HTTPS 傳輸聯網資料，按登入身份限制遊戲資料訪問。我們不出售玩家資料，不將帳號憑證、編隊或遊戲存檔交給廣告平臺做定向投放。</p>
+      <p>Apple、Google 和 Cloudflare 可能在你所在國家或地區之外處理資料，當地的資料保護規則可能有所不同。詳情請參閱 <a href="https://www.apple.com/legal/privacy/">Apple 隱私權政策</a>、<a href="https://firebase.google.com/support/privacy">Firebase 隱私說明</a>和 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 隱私權政策</a>。</p>
+    </section>
+    <section>
+      <h2>每日招募與可選影片</h2>
+      <p>每日招募版由伺服器核對當天次數、抽取結果和保底進度。每日首抽免費。影片功能開放時，你可以選擇觀看影片招募或在失守後復活。跳過影片仍可戰鬥、使用雲端存檔及領取符合條件的免費招募。</p>
+      <p>主動選擇影片或開啟「設定 → 隱私權政策 → 廣告隱私權」時，Google 的同意管理工具會按適用地區檢查隱私選項，可能在裝置上儲存你的選擇。你可以在同一入口檢視或更改可用選項。部分地區沒有額外表單。拒絕或撤回同意可能影響影片供應，不影響之前合法處理的效力。</p>
+      <p>遊戲透過 Google AdMob 請求非個性化激勵廣告。為展示廣告、限制頻次、統計投放和識別無效活動，Google 可能處理 IP 地址及由此推斷的大致地區、裝置或應用標識、系統及應用版本、廣告展示與互動、效能和故障資訊。實際範圍受裝置、地區和隱私選擇影響。詳情見 <a href="https://policies.google.com/technologies/partner-sites?hl=zh-TW">Google 如何使用合作伙伴提供的資訊</a>和 <a href="https://policies.google.com/privacy?hl=zh-TW">Google 隱私權政策</a>。</p>
+      <p>為核實觀看結果，遊戲會向廣告平臺傳遞本次訂單的隨機核驗標記。Google 向我們的服務返回該標記、廣告位、交易編號、觀看時間和獎勵資訊。Cloudflare 服務按帳號記錄訂單、用途、時間、交易編號、結算與補償狀態，復活請求還關聯對局編號。這些資訊用於核對發獎、處理遲到的回執和防止重複領取。伺服器會為帳號保留結算記錄，直至你刪除帳號。</p>
+      <p>為方便舉報廣告，當前存檔在本機只保留最近一次影片請求的訂單號、用途和時間作為舉報資訊。下一次請求會覆蓋它。可在「設定 → 幫助與回饋 → 舉報廣告」點「清除本機記錄」。這不會取消未結算的訂單，也不會刪除伺服器上用於核對獎勵的記錄。</p>
+    </section>
+    <section>
+      <h2>如何保留或刪除存檔</h2>
+      <p>遊客身份依賴本機的登入憑證。退出遊客、刪除應用或更換裝置後可能無法恢復。需要換機時，請先在支援的裝置上綁定 Apple 並確認備份成功。</p>
+      <p>退出登入只會停止當前裝置上的登入會話。在「設定 → 帳號與雲端存檔 → 刪除帳號」中確認後，遊戲會請求刪除登入身份、線上存檔、資產、招募和影片獎勵訂單。已綁定 Apple 的玩家還需要重新驗證原帳號以撤銷授權。處理完成前請保留應用並保持聯網。為防止舊憑證繼續寫入，服務會儲存不包含遊戲進度的帳號摘要鎖，滿兩小時後隨之後的刪除請求分批清理。雲服務的災備副本按服務商的恢復週期過期。帳號存續期間會保留結算和去重記錄。若刪除中斷，請重試或聯絡支援。</p>
+      <p>存檔隨應用資料保留。若要清除本機存檔，請在 iOS 中選擇「刪除 App」。「解除安裝 App」會保留文稿與資料。刪除應用不會刪除線上帳號，刪除線上帳號也不會清掉裝置上所有獨立存檔。</p>
+      <p>如果你啟用了裝置備份，系統可能按你的設定備份應用資料。刪除本機應用不會同時移除已有備份。你可以在系統的備份設定中管理它們。</p>
+    </section>
+    <section>
+      <h2>複製與回饋</h2>
+      <p>點遊戲內的「複製郵箱」、帳號編號、幫助頁的郵箱地址或「複製回饋模板」時，遊戲才會將相應文字寫入系統剪貼簿。模板包含遊戲版本、所選關卡、畫面畫素尺寸和減弱閃光設定。複製不會傳送這些內容。</p>
+      <p>點「聯絡支援」會請求開啟郵件應用，僅預填收件地址和主題。你可以自行貼上、編輯或刪去模板內容。遊戲不會自動附加截圖、存檔或日誌。舉報廣告時，郵件草稿會列出待填寫的問題。僅在你主動選擇附上訂單資訊後，草稿才會加入該次請求的訂單號、時間和用途。你可以在郵件應用中修改或放棄傳送。</p>
+      <p>傳送後，我們會使用你的郵箱地址、來信內容及你選擇附上的資料來處理問題並回復你。處理廣告舉報時，我們可能向廣告服務商提供核查所需的廣告內容、投放時間或相關交易資訊。郵件服務商會按各自的隱私權政策傳遞和儲存郵件。請勿傳送密碼、驗證碼等敏感資訊。</p>
+    </section>
+    <section>
+      <h2>回饋的保留與刪除</h2>
+      <p>我們僅在答覆諮詢、排查問題和處理後續請求所需的時間內保留郵件與附件。處理完成、不再需要時會刪除或去除身份資訊，法律要求保留的部分除外。我們不會出售回饋資訊或將其用於廣告。</p>
+      <p>如需停止後續聯絡、撤回回饋或請求刪除，請透過下方郵箱告知。未成年人回饋問題時，請由監護人協助，避免附上個人資料。</p>
+    </section>
+    <section>
+      <h2>訪問網頁時</h2>
+      <p>遊戲不會在啟動時自動開啟本站。訪問隱私權政策或幫助網頁時，託管服務 GitHub Pages 會收到瀏覽器請求，並可能記錄 IP 地址等技術資訊以保障服務安全。詳情見 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隱私宣告</a>。</p>
+      <p>本站未新增廣告、統計指令碼、跟蹤 Cookie 或線上回饋表單。瀏覽器儲存的網站資料可透過系統或瀏覽器設定管理。政策發生變化時，我們會在本頁更新內容和日期。</p>
+    </section>
+    <section>
+      <h2>隱私權利與諮詢</h2>
+      <p>提供所選服務需要處理帳號和遊戲資料。防止作弊、保護帳號和排查故障需要處理必要的安全資訊。若當地法律要求另行徵得同意，我們會在取得同意後處理。未達到當地獨立同意年齡的玩家，請與監護人一起閱讀本說明，並在取得所需許可後再使用聯網功能或傳送回饋。</p>
+      <p>你或你的監護人可以透過下方郵箱申請查詢、複製、更正或刪除相關資料。根據所在地法律，你還可以要求以便於轉移的格式獲取資料、申請限制處理、提出異議、撤回同意或向當地主管機構投訴。我們會在核實身份及請求範圍後依適用法律處理，並僅使用必要的資訊完成核驗。請勿提供密碼、登入令牌或驗證碼。</p>
+      <p>在遊戲的「郵局設定」中可再次開啟本說明。如因裝置故障或無法登入而不能在遊戲中刪號，請透過下方郵箱說明情況。</p>
+      <a class="address" href="mailto:anarvin212@gmail.com?subject=%E5%A4%A9%E7%A9%BA%E9%83%B5%E5%B1%80%20%C2%B7%20%E9%9A%B1%E7%A7%81%E6%AC%8A%E8%AB%AE%E8%A9%A2">anarvin212@gmail.com</a>
+    </section>
+</main>
+<footer><span>天空郵局 · Feifan An</span><a href="game.html">遊戲介紹</a><a href="support.html">幫助與回饋</a></footer>
+</body></html>
