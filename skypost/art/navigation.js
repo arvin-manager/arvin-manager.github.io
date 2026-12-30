@@ -60,6 +60,8 @@ ready.then(() => {
       const current = i === selected
       if (step.classList.contains('chosen') !== current) step.classList.toggle('chosen',current)
       buttons[i].setAttribute('aria-pressed',String(current))
+      // Keep collapsed descriptions available by reference without reading them as open panels.
+      step.querySelector('p').setAttribute('aria-hidden',String(!current))
       photos[i].inert = !current
       photos[i].setAttribute('aria-hidden',String(!current))
       photos[i].querySelector('a').tabIndex = current ? 0 : -1
