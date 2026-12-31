@@ -1,14 +1,9 @@
-# 团团专注 Timo
+# 團團專注 Timo
 
-官方网站、支持及法律页面，静态托管于本仓库的 `/timo/` 子目录。
+[官網](https://arvin-manager.github.io/timo/)提供 14 種語言的產品介紹、[使用支援](https://arvin-manager.github.io/timo/support.html)、[隱私政策](https://arvin-manager.github.io/timo/privacy.html)與[使用條款](https://arvin-manager.github.io/timo/terms.html)。
 
-- 官网：https://arvin-manager.github.io/timo/
-- 支持：https://arvin-manager.github.io/timo/support.html
-- 隐私政策：https://arvin-manager.github.io/timo/privacy.html
-- 用户协议：https://arvin-manager.github.io/timo/terms.html
-- English：https://arvin-manager.github.io/timo/en/
-- 联系邮箱：anarvin212@gmail.com
+[番茄工作法](https://arvin-manager.github.io/timo/pomodoro.html)和[四象限時間管理法](https://arvin-manager.github.io/timo/eisenhower-matrix.html)提供繁體中文、[簡體中文](https://arvin-manager.github.io/timo/zh-Hans/support.html#guides)與[英文](https://arvin-manager.github.io/timo/en/support.html#guides)版本。
 
-每个页面均有中英文切换。不需要 JavaScript、登录、外部字体或构建服务；不会修改根目录 Workly 网站。
+網站使用靜態 HTML 和本機資源。主專案的 `tool/build_website.py` 產生各語言頁面與[網站地圖](https://arvin-manager.github.io/timo/sitemap.xml)，`tool/verify_website.py` 檢查連結、語言對應與截圖來源。
 
-来源与维护：主 App 项目 `tool/build_website.py` 生成八个 HTML 页面，`timo/style.css` 控制布局，`assets/` 存放已有品牌图片及演示截图。页面图像内含来源元数据。更新数据处理方式时同时更新中英文政策及 App Store Privacy。
+聯絡信箱 [anarvin212@gmail.com](mailto:anarvin212@gmail.com)

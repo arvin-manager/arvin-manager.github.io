@@ -16,3 +16,38 @@
 /* The companion sits directly on the paper, with a few quiet geometric accents. */
 .companion-sparkles{position:absolute;inset:0;pointer-events:none;z-index:-1}.sparkle{position:absolute;width:27px;height:27px;stroke-width:1.2;stroke-linejoin:round;stroke:#bd944f;fill:#ffe5a1}.sparkle-gold{inset-inline-start:6%;top:14%;transform:rotate(-12deg)}.sparkle-peach{inset-inline-end:4%;top:64%;width:19px;height:19px;fill:#f6d5c7;stroke:#c69c84;transform:rotate(10deg)}.companion-dot{position:absolute;inset-inline-end:15%;top:13%;width:7px;height:7px;border-radius:50%;background:#d9dfc4}.hero-art .hand-note{position:relative;display:table;margin-inline:auto;padding-bottom:8px}.hero-art .hand-note::after{content:"";position:absolute;inset-inline:15%;bottom:0;border-bottom:2px solid #e5c98d;border-radius:50%;transform:rotate(-1deg)}
 @media(max-width:620px){.hero-art{padding-top:18px;padding-bottom:10px}.hero-mascot{width:260px;filter:drop-shadow(0 12px 10px #69432a16)}.hero-art .hand-note{margin-top:16px}.sparkle-gold{inset-inline-start:3%;top:12%;width:23px;height:23px}.sparkle-peach{inset-inline-end:3%;top:61%;width:16px;height:16px}.companion-dot{inset-inline-end:12%;top:10%;width:6px;height:6px}}
+
+/* Show the real localized timer in the hero. Logical insets mirror the artwork in Arabic. */
+.hero-preview{width:min(54%,190px);height:auto;margin-inline:12% auto;border:1px solid #d7c8a5;border-radius:28px;box-shadow:0 12px 32px #69432a1a}
+.hero-art .hero-mascot{position:absolute;width:34%;max-width:145px;inset-inline-end:4%;bottom:80px;margin:0;animation:none}
+.hero-art .hand-note{margin-top:18px}
+.hero-copy .availability,.plus-section .availability,.guide .availability{font-size:14px;margin-top:14px}
+.guide-link{margin-top:16px;font-size:16px;color:#803723;text-decoration-thickness:1.5px}
+.guide-link:hover{color:#4e2116}
+.plus-section{margin-top:48px;padding-block:50px;text-align:center;border-block:1px solid var(--line)}
+.plus-section h2{font-size:30px}
+.plus-section>p:first-of-type{margin:18px auto 0;max-width:65ch;text-wrap:balance}
+.plus-section .actions,.guide aside .actions{justify-content:center;margin-top:20px}
+.reading-list{margin-bottom:44px}
+.reading-list h2{margin-bottom:12px}
+.reading-list .guide-link{display:block;width:fit-content;margin-top:0}
+.guide .doc-heading{max-width:920px;padding-bottom:24px}
+.guide .doc-heading h1{font-size:clamp(2rem,3.7vw,3.35rem)}
+.guide-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(270px,30%);align-items:start;gap:clamp(32px,6vw,80px)}
+.guide .prose{max-width:68ch}
+.guide .prose p{font-size:17px;line-height:1.85}
+.guide .prose p+p{margin-top:14px}
+.guide aside{text-align:center;padding-top:32px}
+.guide aside .app-screen{max-width:246px}
+.next-guide{margin-top:56px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:space-between;padding:32px 0 56px}
+.next-guide .guide-link{margin:0}
+@media(max-width:720px){
+  .hero{grid-template-columns:1fr;gap:14px;min-height:0}
+  .hero-art{max-width:320px;width:100%;margin:auto}
+  .hero-preview{width:min(58%,190px);margin-inline-start:10%}
+  .hero-art .hero-mascot{width:30%;bottom:72px}
+  .guide-body{grid-template-columns:1fr;gap:8px}
+  .guide .doc-heading{padding-bottom:4px}
+}
+.reading-list{scroll-margin-top:28px}
+@media(min-width:901px){.hero-copy h1{max-width:100%;font-size:clamp(2.6rem,4.4vw,3.7rem)}}
